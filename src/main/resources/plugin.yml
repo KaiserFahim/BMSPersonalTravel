@@ -1,0 +1,12 @@
+name: BMSPersonalTravel
+version: '1.0.0'
+main: bms.travel.PersonalTravel
+api-version: '26.2'
+depend: [MythicMobs, ModelEngine]
+commands:
+  bmstravel:
+    description: Internal bridge for personal Waystones, portals, and scrolls
+permissions:
+  bmspersonaltravel.admin:
+    description: Reload the portal visibility mode
+    default: op

@@ -1,0 +1,24 @@
+{
+  "name": "BMSPersonalTravel",
+  "repo": "BMSPersonalTravel",
+  "version": "1.0.0",
+  "live": true,
+  "artifact": "artifacts/BMSPersonalTravel-1.0.0.jar",
+  "sha256": "eb264ac725efc855d97af579087751c646c68e02aded28ea3c5468893c956114",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "bms/travel/PersonalTravel",
+      "source": "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-11-06\\can-you-access-this-api-key-4\\work\\personal-travel\\PersonalTravel.java",
+      "sha256": "3f7fde37f42170bf3a9b6c78d431efad1e449901093075c340edc069d4b16253",
+      "alternatives": []
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\rank_platform_20261130\\before\\BMSPersonalTravel-1.0.0.jar",
+    "C:\\Users\\Kaiser-Fahim\\Documents\\Codex\\2026-11-06\\can-you-access-this-api-key-4\\work\\BMSPersonalTravel-1.0.0.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}

@@ -1,0 +1,4 @@
+# PRIVATE_ONLY: only owners can use their portals.
+# PUBLIC_ONLY: all complete portal pairs are public.
+# BOTH: owners can switch each pair with sneak + right-click. New pairs are private.
+portal-mode: BOTH
